@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b14">
+    <title>CODE LAB | 26-VARIANT</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="brand">CODE <span>LAB</span></div>
+        <p>26-VARIANT | C++ AMALIY TOPSHIRIQLAR</p>
+    </header>
+
+    <main class="container">
+
+        <!-- MASALALAR -->
+        <aside class="sidebar">
+            <h2>MASALALAR</h2>
+            <div id="taskList"></div>
+        </aside>
+
+        <!-- ASOSIY ISH MAYDONI -->
+        <section class="workspace">
+
+            <div class="task-info">
+                <div>
+                    <span class="small-label">TANLANGAN TOPSHIRIQ</span>
+                    <h2 id="taskTitle">Masala yuklanmoqda...</h2>
+                </div>
+
+                <span id="runStatus" class="status">KUTILMOQDA</span>
+
+                <p id="taskDescription">Masala sharti shu yerda ko‘rinadi.</p>
+            </div>
+
+            <!-- KOD MUHARRIRI -->
+            <div class="editor-section">
+
+                <div class="editor-header">
+                    <h3>C++ KOD</h3>
+                    <span id="fileName">1_for.cpp</span>
+                </div>
+
+                <textarea
+                    id="codeEditor"
+                    spellcheck="false"
+                    placeholder="C++ kodi yuklanmoqda..."
+                ></textarea>
+
+                <div class="editor-actions">
+                    <button id="pasteBtn" class="secondary-btn">
+                        PASTE
+                    </button>
+
+                    <button id="copyBtn" class="secondary-btn">
+                        COPY
+                    </button>
+
+                    <button id="resetBtn" class="secondary-btn">
+                        RESET
+                    </button>
+
+                    <button id="runBtn" class="run-btn">
+                        ▶ RUN CODE
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- KIRISH MA'LUMOTLARI -->
+            <div class="input-section">
+                <h3>KIRISH MA'LUMOTLARI (STDIN)</h3>
+
+                <textarea
+                    id="stdinInput"
+                    placeholder="Dasturga kiritiladigan ma'lumotlarni yozing..."
+                ></textarea>
+            </div>
+
+            <!-- NATIJA -->
+            <div class="result-section">
+
+                <div class="result-header">
+                    <h3>NATIJA</h3>
+                    <span id="executionTime">Execution time: —</span>
+                    <span id="memoryUsage">Memory: —</span>
+                </div>
+
+                <pre id="output">Birinchi masala kodi yuklanmoqda...</pre>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        CODE LAB © 2026 | 26-VARIANT
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
