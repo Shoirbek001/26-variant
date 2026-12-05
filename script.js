@@ -141,9 +141,9 @@ async function selectTask(id) {
     runStatus.textContent = "YUKLANMOQDA";
 
     try {
-        const response = await fetch(`./codes/${task.file}`, {
-            cache: "no-store"
-        });
+    const response = await fetch(`./code/${task.file}`, {
+        cache: "no-store"
+    });
 
         if (!response.ok) {
             throw new Error(
