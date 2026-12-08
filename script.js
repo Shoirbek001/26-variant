@@ -281,8 +281,8 @@ async function runCode() {
         let result = null;
 
         // Natijani kutish
-        for (let i = 0; i < 30; i++) {
-            await new Promise(resolve => setTimeout(resolve, 1000));
+       for (let i = 0; i < 90; i++) {
+    await new Promise(resolve => setTimeout(resolve, 1000));
 
             const checkResponse = await fetch(
                 `${API_URL}/submissions/${data.token}?base64_encoded=false`
@@ -304,7 +304,7 @@ async function runCode() {
             }
 
             output.textContent =
-                `Dastur bajarilmoqda... (${i + 1}/30)`;
+               `Dastur bajarilmoqda... (${i + 1}/90)`
         }
 
         if (!result || [1, 2].includes(result.status?.id)) {
